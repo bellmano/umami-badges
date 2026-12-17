@@ -12,6 +12,8 @@ Generate dynamic badges for your Umami website analytics! Show off your website 
 
 ## :rocket: Quick Start
 
+> Umami Cloud now requires a Pro subscription to generate new API keys.
+
 ### 1. Get Your Website ID and API Key
 
 You'll need:
